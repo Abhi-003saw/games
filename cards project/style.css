@@ -1,0 +1,54 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+#main{
+    height:100%;
+    width:100%;
+    text-align: center;
+}
+.cards{
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    height: 600px;
+    width: 300px;
+    border: 1px solid brown ;
+    border-radius: 10%;
+    overflow: hidden;
+}
+#card1{
+    z-index:4;
+    /*transforn nii diye kyki main me mene diya already or mera cars one 0 degree h ekdum sidha h  */
+}
+#card2{
+    z-index:3;
+    transform: translate(-50%,-50%) rotate(-7deg);
+}
+#card2:hover{
+    z-index: 10;
+}
+#card3{
+    z-index: 2;
+    transform: translate(-50%,-50%) rotate(-14deg);
+}
+#card3:hover{
+    z-index: 10;
+}
+#card4{
+    z-index: 1;
+    transform: translate(-50%,-50%) rotate(-21deg);
+}
+#card4:hover{
+    z-index: 10;
+}
+.cards img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
